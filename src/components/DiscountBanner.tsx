@@ -2,7 +2,7 @@
 
 import { Box, Container, Text, Group, CloseButton } from '@mantine/core';
 import { motion, AnimatePresence } from 'framer-motion';
-import { useState, useEffect, useRef } from 'react';
+import { memo, useCallback, useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { trackEvent, EVENTS } from '@/lib/analytics';
 
@@ -22,11 +22,11 @@ export function useDiscountBanner() {
     }
   }, []);
 
-  const handleDismiss = () => {
+  const handleDismiss = useCallback(() => {
     setIsVisible(false);
     sessionStorage.setItem(BANNER_DISMISSED_KEY, 'true');
     trackEvent(EVENTS.BANNER_DISMISS, { banner: 'managed-hosting' });
-  };
+  }, []);
 
   // Only show banner after mount to prevent hydration flash
   return { 
@@ -37,7 +37,10 @@ export function useDiscountBanner() {
   };
 }
 
-export function DiscountBanner({ isVisible, onDismiss }: { isVisible: boolean; onDismiss: () => void }) {
+// Memoized: the height 0 → 'auto' keyframe makes framer-motion re-measure the DOM on
+// every re-render, and its scroll save/restore cancels any in-flight smooth scroll
+// (breaking anchor links). Navigation re-renders on scroll, so this must not re-render with it.
+export const DiscountBanner = memo(function DiscountBanner({ isVisible, onDismiss }: { isVisible: boolean; onDismiss: () => void }) {
   const handleClick = () => {
     trackEvent(EVENTS.BANNER_CLICK, { banner: 'managed-hosting' });
   };
@@ -124,4 +127,4 @@ export function DiscountBanner({ isVisible, onDismiss }: { isVisible: boolean; o
       )}
     </AnimatePresence>
   );
-}
+});

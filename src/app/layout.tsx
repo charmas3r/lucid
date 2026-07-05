@@ -3,6 +3,7 @@ import { DM_Sans } from 'next/font/google';
 import { MantineProvider, ColorSchemeScript } from '@mantine/core';
 import { Analytics } from '@vercel/analytics/next';
 import { theme } from '@/theme';
+import { SmoothAnchors } from '@/components/SmoothAnchors';
 import '@mantine/core/styles.css';
 import './globals.css';
 
@@ -30,6 +31,9 @@ export const metadata: Metadata = {
     'digital agency',
     'website design',
   ],
+  alternates: {
+    canonical: '/',
+  },
 };
 
 export default function RootLayout({
@@ -38,7 +42,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <head>
         <ColorSchemeScript defaultColorScheme="dark" />
         {/* Favicons */}
@@ -57,6 +61,7 @@ export default function RootLayout({
       </head>
       <body className={dmSans.variable}>
         <MantineProvider theme={theme} defaultColorScheme="dark">
+          <SmoothAnchors />
           {children}
         </MantineProvider>
         <Analytics />
