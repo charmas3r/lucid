@@ -16,6 +16,9 @@ export const metadata: Metadata = {
     'UX optimization',
     'San Diego',
   ],
+  alternates: {
+    canonical: '/services/conversion-optimization',
+  },
   openGraph: {
     title: 'Conversion Optimization | Lucid',
     description:

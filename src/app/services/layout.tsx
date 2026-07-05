@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   },
   description:
     'Web development, mobile apps, e-commerce, SEO, and conversion optimization from Lucid Web Studios — clarity-driven digital solutions for San Diego.',
+  alternates: {
+    canonical: '/services',
+  },
   openGraph: {
     title: 'Services | Lucid',
     description:

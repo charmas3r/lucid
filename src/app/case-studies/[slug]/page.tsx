@@ -41,6 +41,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       'portfolio',
       'San Diego web design',
     ].filter(Boolean) as string[],
+    alternates: {
+      canonical: `/case-studies/${slug}`,
+    },
     openGraph: {
       title: `${caseStudy.title} | Case Study`,
       description: caseStudy.description,
