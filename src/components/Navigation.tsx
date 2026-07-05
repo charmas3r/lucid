@@ -16,7 +16,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useState, useEffect, useRef } from 'react';
-import { IconChevronDown, IconCode, IconDeviceMobile, IconShoppingCart, IconSearch, IconChartBar, IconX, IconPhone } from '@tabler/icons-react';
+import { IconChevronDown, IconCode, IconDeviceMobile, IconShoppingCart, IconSearch, IconChartBar, IconMapPin, IconX, IconPhone } from '@tabler/icons-react';
 import { DiscountBanner, useDiscountBanner } from './DiscountBanner';
 import { trackEvent, EVENTS } from '@/lib/analytics';
 
@@ -25,6 +25,7 @@ const serviceSubLinks = [
   { label: 'Mobile Apps', href: '/services/mobile-apps', icon: IconDeviceMobile },
   { label: 'E-Commerce', href: '/services/ecommerce', icon: IconShoppingCart },
   { label: 'SEO Services', href: '/services/seo-services', icon: IconSearch },
+  { label: 'Local SEO', href: '/services/local-seo', icon: IconMapPin },
   { label: 'Conversion Optimization', href: '/services/conversion-optimization', icon: IconChartBar },
 ];
 

@@ -122,6 +122,18 @@ const services = [
     gradient: 'linear-gradient(135deg, #1F4FD8 0%, #0CCE6B 100%)',
     startingPrice: '750',
   },
+  {
+    icon: IconMapPin,
+    title: 'Local SEO',
+    tagline: 'Win the Google Map Pack',
+    description:
+      'When Escondido customers search nearby, most pick from the top three map results. We optimize your Google Business Profile, citations, reviews, and location content to put you there.',
+    href: '/services/local-seo',
+    highlights: ['Google Business Profile', 'Map Pack Ranking', 'Reviews & Citations'],
+    gradient: 'linear-gradient(135deg, #0CCE6B 0%, #4DA3FF 100%)',
+    startingPrice: seoStartingPrice,
+    priceLabel: '/month',
+  },
 ];
 
 const stats = [

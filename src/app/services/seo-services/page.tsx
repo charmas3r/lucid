@@ -29,6 +29,8 @@ import {
   IconMessageChatbot,
   IconBrain,
   IconSparkles,
+  IconMapPin,
+  IconArrowRight,
 } from '@tabler/icons-react';
 import { Navigation, Footer, AIQueryDemo, RequestReportButton, SeoPackages } from '@/components';
 
@@ -1066,6 +1068,74 @@ export default function SEOServicesPage() {
                 </motion.div>
               ))}
             </SimpleGrid>
+          </Container>
+        </Box>
+
+        {/* Local SEO cross-link */}
+        <Box
+          component="section"
+          py={80}
+          style={{ background: '#0A1A3F' }}
+        >
+          <Container size="lg">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+            >
+              <Box
+                p={{ base: 'xl', md: 40 }}
+                style={{
+                  background: 'linear-gradient(135deg, rgba(12, 206, 107, 0.08) 0%, rgba(77, 163, 255, 0.08) 100%)',
+                  borderRadius: 24,
+                  border: '1px solid rgba(12, 206, 107, 0.15)',
+                }}
+              >
+                <SimpleGrid cols={{ base: 1, md: 2 }} spacing="xl" style={{ alignItems: 'center' }}>
+                  <Stack gap="md">
+                    <Group gap="sm">
+                      <ThemeIcon
+                        size={48}
+                        radius="xl"
+                        style={{ background: 'linear-gradient(135deg, #0CCE6B 0%, #4DA3FF 100%)' }}
+                      >
+                        <IconMapPin size={24} color="#FFFFFF" />
+                      </ThemeIcon>
+                      <Box>
+                        <Text size="xs" fw={600} tt="uppercase" style={{ color: '#0CCE6B', letterSpacing: '0.5px' }}>
+                          Serve a Local Area?
+                        </Text>
+                        <Title order={3} style={{ color: '#FFFFFF', fontSize: '1.5rem' }}>
+                          Get Found in the Google Map Pack
+                        </Title>
+                      </Box>
+                    </Group>
+                    <Text size="md" lh={1.8} style={{ color: 'rgba(255, 255, 255, 0.7)' }}>
+                      If your customers are in Escondido or North County San Diego, technical SEO is only
+                      half the picture. Our Local SEO service optimizes your Google Business Profile, citations,
+                      and reviews so nearby searchers find you first.
+                    </Text>
+                  </Stack>
+                  <Box ta={{ base: 'left', md: 'right' }}>
+                    <Button
+                      component={Link}
+                      href="/services/local-seo"
+                      size="md"
+                      radius="xl"
+                      rightSection={<IconArrowRight size={16} />}
+                      styles={{
+                        root: {
+                          background: 'linear-gradient(135deg, #0CCE6B 0%, #1F4FD8 100%)',
+                        },
+                      }}
+                    >
+                      Explore Local SEO
+                    </Button>
+                  </Box>
+                </SimpleGrid>
+              </Box>
+            </motion.div>
           </Container>
         </Box>
 

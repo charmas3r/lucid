@@ -40,6 +40,7 @@ const sitemap: { heading: string; links: { label: string; href: string }[] }[] =
       { label: 'Mobile Apps', href: '/services/mobile-apps' },
       { label: 'E-Commerce', href: '/services/ecommerce' },
       { label: 'SEO Services', href: '/services/seo-services' },
+      { label: 'Local SEO', href: '/services/local-seo' },
       { label: 'Conversion Optimization', href: '/services/conversion-optimization' },
     ],
   },
