@@ -415,7 +415,7 @@ export function CaseStudyContent({ caseStudy }: CaseStudyContentProps) {
                           component="a"
                           href={caseStudy.newSiteUrl}
                           target="_blank"
-                          rel="noopener noreferrer"
+                          rel="noopener noreferrer nofollow"
                           size="lg"
                           radius="xl"
                           mt="md"
