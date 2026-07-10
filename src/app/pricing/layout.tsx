@@ -8,9 +8,9 @@ export const metadata: Metadata = {
     canonical: '/pricing',
   },
   openGraph: {
-    title: 'Pricing | Lucid Web Studios',
+    title: 'Packages | Lucid Web Studios',
     description:
-      'Quality work at fair, transparent rates for web design, development, mobile apps, e-commerce, and SEO.',
+      'Simple packages for North County San Diego businesses — start with a Launchpad foundation, then grow with a monthly Local Starter, Growth, or Market Leader SEO & marketing retainer.',
     type: 'website',
     siteName: 'Lucid Web Studios',
   },
