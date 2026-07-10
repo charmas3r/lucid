@@ -24,6 +24,10 @@
 .DS_Store
 *.pem
 
+# agent/harness scratch
+.harness/
+.superpowers/
+
 # debug
 npm-debug.log*
 yarn-debug.log*
