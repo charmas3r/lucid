@@ -6,6 +6,16 @@
  * can never drift apart. Update prices/deliverables in this file only.
  */
 
+/**
+ * FINAL-STEP TODO (restore before launch): retainer prices are hidden during
+ * the Phase 1 repositioning. Original figures to restore:
+ *   Local Starter — $500/mo (priceValue 500)
+ *   Growth        — $850/mo (priceValue 850)
+ *   Market Leader — $1,200/mo (priceValue 1200)
+ *   seoStartingPrice — '500'
+ *   seoBundleOffer — '30% off' the one-time fix with a 6-month Growth+ commitment
+ */
+
 export interface SeoPackage {
   id: string;
   name: string;
@@ -18,7 +28,7 @@ export interface SeoPackage {
   tagline: string;
   description: string;
   features: string[];
-  /** Visually emphasize this tier (used for "Grow"). */
+  /** Visually emphasize this tier (used for "Growth"). */
   highlighted?: boolean;
 }
 
@@ -43,16 +53,15 @@ export const seoOneTimeFix: SeoPackage = {
 
 /**
  * Phase 2 — ongoing monthly retainers. Deliverables escalate across tiers:
- * Maintain (one content piece), Grow (one of each), Dominate (two of each plus
- * unlimited CRO and A/B testing).
+ * Local Starter (one content piece), Growth (one of each), Market Leader (two
+ * of each plus unlimited CRO and A/B testing).
  */
 export const seoRetainerTiers: SeoPackage[] = [
   {
     id: 'maintain',
     name: 'Local Starter',
-    price: '$500',
-    priceValue: 500,
-    cadence: '/mo',
+    price: 'Get a quote',
+    cadence: '',
     tagline: 'Keep momentum month over month',
     description:
       'Steady, compounding progress that keeps your rankings and conversions moving in the right direction.',
@@ -65,9 +74,8 @@ export const seoRetainerTiers: SeoPackage[] = [
   {
     id: 'grow',
     name: 'Growth',
-    price: '$850',
-    priceValue: 850,
-    cadence: '/mo',
+    price: 'Get a quote',
+    cadence: '',
     tagline: 'Accelerate on every front',
     description:
       'One of each deliverable every month so traffic, local presence, and conversions all advance together.',
@@ -81,9 +89,8 @@ export const seoRetainerTiers: SeoPackage[] = [
   {
     id: 'dominate',
     name: 'Market Leader',
-    price: '$1,200',
-    priceValue: 1200,
-    cadence: '/mo',
+    price: 'Get a quote',
+    cadence: '',
     tagline: 'Own your market',
     description:
       'Maximum output and a continuous experimentation program run in lockstep with your marketing team.',
@@ -97,15 +104,15 @@ export const seoRetainerTiers: SeoPackage[] = [
 ];
 
 /**
- * Bundle incentive: 30% off the one-time SEO & conversion fix when paired with
- * a 6-month commitment to Grow or higher.
+ * Bundle incentive: pair the one-time SEO & conversion fix with a 6-month
+ * commitment to Growth or higher and save on the upfront cost.
  */
 export const seoBundleOffer = {
-  label: '30% off',
-  headline: 'Bundle & save 30% on your one-time SEO & conversion fix',
+  label: 'Bundle & save',
+  headline: 'Bundle your Launchpad with a retainer and save',
   description:
-    'Pair the one-time SEO & conversion fix with a 6-month commitment to Grow or higher and take 30% off the upfront cost.',
+    'Pair your one-time Launchpad foundation with a 6-month commitment to Growth or higher and save on the upfront cost. Ask us for a bundled quote.',
 };
 
 /** Lowest monthly retainer price, for "starting at" teasers. */
-export const seoStartingPrice = '500';
+export const seoStartingPrice = 'a custom quote';

@@ -680,7 +680,7 @@ function ClaimForm() {
                 placeholder="Not interested / select tier"
                 data={[
                   { value: '', label: 'Not interested' },
-                  ...seoTiers.map((tier) => ({ value: tier.id, label: `${tier.name} — ${tier.price}/mo` })),
+                  ...seoTiers.map((tier) => ({ value: tier.id, label: `${tier.name} — ${tier.price}` })),
                 ]}
                 value={seoInterest}
                 onChange={(value) => setSeoInterest(value || '')}
