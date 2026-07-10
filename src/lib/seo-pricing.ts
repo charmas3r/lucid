@@ -28,7 +28,7 @@ export interface SeoPackage {
  */
 export const seoOneTimeFix: SeoPackage = {
   id: 'seo-fix',
-  name: 'SEO Foundation Fix',
+  name: 'Launchpad',
   price: 'Custom quote',
   cadence: 'scoped per site',
   tagline: 'The foundation every engagement starts with',
@@ -49,7 +49,7 @@ export const seoOneTimeFix: SeoPackage = {
 export const seoRetainerTiers: SeoPackage[] = [
   {
     id: 'maintain',
-    name: 'Maintain',
+    name: 'Local Starter',
     price: '$500',
     priceValue: 500,
     cadence: '/mo',
@@ -64,7 +64,7 @@ export const seoRetainerTiers: SeoPackage[] = [
   },
   {
     id: 'grow',
-    name: 'Grow',
+    name: 'Growth',
     price: '$850',
     priceValue: 850,
     cadence: '/mo',
@@ -80,7 +80,7 @@ export const seoRetainerTiers: SeoPackage[] = [
   },
   {
     id: 'dominate',
-    name: 'Dominate',
+    name: 'Market Leader',
     price: '$1,200',
     priceValue: 1200,
     cadence: '/mo',
