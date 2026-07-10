@@ -175,7 +175,7 @@ const seoTiers = seoRetainerTiers.map((tier) => ({
   id: tier.id,
   name: tier.name,
   price: tier.price,
-  unit: 'per month',
+  unit: tier.cadence,
   description: tier.description,
   highlighted: Boolean(tier.highlighted),
 }));
@@ -1331,9 +1331,11 @@ export default function FreePage() {
                         <Text fw={700} size="xl" style={{ color: '#4DA3FF' }}>
                           {tier.price}
                         </Text>
-                        <Text size="sm" style={{ color: '#7A94BA' }}>
-                          {tier.unit}
-                        </Text>
+                        {tier.unit && (
+                          <Text size="sm" style={{ color: '#7A94BA' }}>
+                            {tier.unit}
+                          </Text>
+                        )}
                       </Group>
                       <Text size="sm" style={{ color: 'rgba(255, 255, 255, 0.72)', lineHeight: 1.6 }}>
                         {tier.description}

@@ -13,11 +13,8 @@ import {
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 import {
-  IconDeviceDesktop,
   IconDeviceMobile,
   IconWorld,
-  IconMail,
-  IconSettings,
   IconMapPin,
   IconSearch,
   IconChartBar,
