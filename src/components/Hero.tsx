@@ -62,10 +62,10 @@ function HeroCubeVisual() {
 }
 
 const trustBadges = [
-  { icon: IconCode, label: '10+ Years Experience' },
+  { icon: IconMapPin, label: 'North County San Diego' },
   { icon: IconCurrencyDollar, label: 'Transparent Pricing' },
-  { icon: IconCalendarCheck, label: 'Enterprise-Proven Expertise' },
-  { icon: IconMapPin, label: 'Located in Escondido, CA' },
+  { icon: IconCalendarCheck, label: '10+ Years Experience' },
+  { icon: IconCode, label: 'Websites Built to Rank' },
 ];
 
 // Simplified animations for better LCP - no initial opacity:0
@@ -128,7 +128,7 @@ export function Hero() {
                     padding: '10px 16px',
                   }}
                 >
-                  Your reliable digital partner
+                  SEO & Internet Marketing · North County San Diego
                 </Badge>
               </div>
 
@@ -142,14 +142,15 @@ export function Hero() {
                     color: '#FFFFFF',
                   }}
                 >
-                  Escondido{' '}
+                  We solve the{' '}
                   <Text
                     component="span"
                     inherit
                     className="metallic-text"
                   >
-                    Web Development
-                  </Text>
+                    digital puzzle
+                  </Text>{' '}
+                  for your new business
                 </Title>
               </div>
 
@@ -160,10 +161,10 @@ export function Hero() {
                   lh={1.7}
                   style={{ color: '#A5B4CF' }}
                 >
-                  From new digital projects to process optimization and support,
-                  we partner with Escondido and North County San Diego businesses —
-                  from Grand Avenue storefronts to Deer Springs startups — to
-                  deliver impactful results.
+                  SEO & internet marketing for North County San Diego. We get new
+                  businesses found on Google — building your site and Google
+                  Business Profile foundation, then growing it with local SEO,
+                  content, and ads.
                 </Text>
               </div>
 
