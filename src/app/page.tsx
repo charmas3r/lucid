@@ -1,5 +1,5 @@
 import dynamic from 'next/dynamic';
-import { Navigation, Hero, Footer } from '@/components';
+import { Navigation, Hero, Footer, BlogTeaser } from '@/components';
 import { HomeBusinessSchema } from '@/components/local-seo';
 
 // Lazy load below-the-fold components to improve LCP
@@ -23,6 +23,7 @@ export default function Home() {
         <SeoPackages />
         <ToolStack />
         <Testimonials />
+        <BlogTeaser />
         <About />
         <CTA />
       </main>

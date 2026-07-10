@@ -32,6 +32,7 @@ const serviceSubLinks = [
 const navLinks = [
   { label: 'SERVICES', href: '/services', hasDropdown: true },
   { label: 'CASE STUDIES', href: '/case-studies' },
+  { label: 'BLOG', href: '/blog' },
   { label: 'PACKAGES', href: '/pricing' },
   { label: 'ABOUT', href: '/about' },
 ];

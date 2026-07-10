@@ -13,3 +13,4 @@ export { ReportRequestWizard, RequestReportButton } from './ReportRequestWizard'
 export { DiscountBanner } from './DiscountBanner';
 export { SeoPackages } from './SeoPackages';
 export { SmoothAnchors } from './SmoothAnchors';
+export { BlogTeaser } from './BlogTeaser';
