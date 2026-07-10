@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Pricing | San Diego Web Design',
+  title: 'Packages',
   description:
-    'Transparent pricing for web design, development, mobile apps, e-commerce, and SEO. Quality work at fair rates from Lucid Web Studios in San Diego.',
+    'Simple packages for North County San Diego businesses — start with a Launchpad foundation, then grow with a monthly Local Starter, Growth, or Market Leader SEO & marketing retainer.',
   alternates: {
     canonical: '/pricing',
   },

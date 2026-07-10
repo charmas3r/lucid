@@ -300,7 +300,7 @@ export default function PricingPage() {
                       color: '#FFFFFF',
                     }}
                   >
-                    Quality Work,{' '}
+                    Packages built to{' '}
                     <Text
                       component="span"
                       inherit
@@ -310,7 +310,7 @@ export default function PricingPage() {
                         WebkitTextFillColor: 'transparent',
                       }}
                     >
-                      Fair Pricing
+                      get you found
                     </Text>
                   </Title>
                 </motion.div>
@@ -323,8 +323,7 @@ export default function PricingPage() {
                     lh={1.8}
                     style={{ color: 'rgba(255, 255, 255, 0.7)' }}
                   >
-                    Every project is different. We scope and price based on your specific needs —
-                    no cookie-cutter packages, no surprise invoices. Let&apos;s talk about what you need.
+                    Start with a Launchpad foundation — your website and Google Business Profile, set up to rank. Then grow with a monthly retainer sized to your goals. Every engagement is scoped to your business, so reach out for a quote.
                   </Text>
                 </motion.div>
 
