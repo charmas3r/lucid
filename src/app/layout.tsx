@@ -18,18 +18,20 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.lucidweb.studio'),
   title: {
-    default: 'Escondido Web Development | Lucid Web Studios',
+    default: 'North County San Diego SEO & Internet Marketing | Lucid Web Studios',
     template: '%s | Lucid Web Studios',
   },
   description:
-    'Lucid Web Studios brings clarity to Escondido businesses with custom web design, development, mobile apps, and SEO. Fast, modern sites built to convert.',
+    'Lucid Web Studios helps North County San Diego businesses get found on Google and turn searches into customers — local SEO, content, link building, PPC, and the website foundation to grow on.',
   keywords: [
+    'local SEO',
+    'SEO services',
+    'Google Business Profile',
+    'internet marketing',
+    'North County San Diego SEO',
+    'content marketing',
+    'PPC',
     'web design',
-    'web development',
-    'mobile development',
-    'SEO',
-    'digital agency',
-    'website design',
   ],
   alternates: {
     canonical: '/',
