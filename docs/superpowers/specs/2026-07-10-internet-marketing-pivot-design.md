@@ -50,7 +50,7 @@ Search intent / SEO is the core:
 **To:** a search-first internet marketing studio for North County San Diego.
 
 - **Positioning statement:** *Lucid Web Studios helps North County San Diego businesses — especially new ones — get found on Google and turn searches into customers. We build the foundation (website + Google Business Profile) and grow it with ongoing SEO, content, and ads.*
-- **Preserve the "Lucid = clarity" brand equity.** Hero direction: *"Get found. Get chosen."* with subline *"SEO & internet marketing for North County San Diego."*
+- **Preserve the "Lucid = clarity" brand equity.** Hero direction: *"We solve the digital puzzle for your new business"* with subline *"SEO & internet marketing for North County San Diego."* The puzzle→clarity metaphor ties back to the Lucid brand and speaks directly to the new-business focus.
 - **Metadata shift:** default title → `North County San Diego SEO & Internet Marketing | Lucid Web Studios`; description rewritten to lead with getting found on Google; keywords reordered to lead with local SEO, SEO services, Google Business Profile, content marketing, PPC.
 - Web design/dev copy reframed as *"the foundation we build on."*
 
