@@ -13,53 +13,53 @@ import {
 import { motion, useInView } from 'framer-motion';
 import { useRef } from 'react';
 import {
-  IconDeviceDesktop,
   IconDeviceMobile,
   IconWorld,
-  IconMail,
-  IconSettings,
+  IconMapPin,
+  IconSearch,
+  IconChartBar,
 } from '@tabler/icons-react';
 
 const services = [
   {
-    icon: IconDeviceDesktop,
-    title: 'Web Apps',
-    subtitle: 'DEV & SUPPORT',
+    icon: IconMapPin,
+    title: 'Local SEO & Google Business Profile',
+    subtitle: 'GET FOUND',
     description:
-      'From complex applications to bespoke platforms, we deliver high-performance systems that align with your goals and fuel business growth.',
-    techs: ['REACT', 'NEXTJS', 'NESTJS', 'TYPESCRIPT'],
+      'We put your business on the map — Google Business Profile optimization, local citations, reviews, and "near me" rankings across North County San Diego.',
+    techs: ['GBP', 'CITATIONS', 'REVIEWS', 'MAPS'],
+  },
+  {
+    icon: IconSearch,
+    title: 'SEO & Content',
+    subtitle: 'RANK & GROW',
+    description:
+      'Search-intent keyword strategy, on-page optimization, and content that ranks — turning organic search into a steady stream of qualified leads.',
+    techs: ['KEYWORD RESEARCH', 'ON-PAGE', 'CONTENT', 'TECHNICAL SEO'],
+  },
+  {
+    icon: IconChartBar,
+    title: 'Link Building & PPC',
+    subtitle: 'AUTHORITY & ADS',
+    description:
+      'Grow domain authority with citations and link building, and drive immediate leads with managed Google Ads while your SEO compounds.',
+    techs: ['LINK BUILDING', 'GOOGLE ADS', 'DOMAIN AUTHORITY'],
+  },
+  {
+    icon: IconWorld,
+    title: 'Website Foundation',
+    subtitle: 'BUILD & SUPPORT',
+    description:
+      'Fast, modern, SEO-ready websites that give your marketing a foundation to grow on — plus ongoing support to keep it converting.',
+    techs: ['NEXTJS', 'SEO-READY', 'MOBILE-FIRST'],
   },
   {
     icon: IconDeviceMobile,
     title: 'Mobile Apps',
-    subtitle: 'DEV & SUPPORT',
+    subtitle: 'BUILD & SUPPORT',
     description:
-      'We create mobile applications with a modern design that enhance the user experience.',
+      'When your business needs more than a website, we build modern mobile applications that enhance the customer experience.',
     techs: ['IOS', 'ANDROID', 'REACT NATIVE'],
-  },
-  {
-    icon: IconWorld,
-    title: 'Business Websites',
-    subtitle: 'DEV & SUPPORT',
-    description:
-      'We create personalized websites that reflect the unique identity of your brand.',
-    techs: ['WORDPRESS', 'STRAPI', 'WEBFLOW'],
-  },
-  {
-    icon: IconMail,
-    title: 'Product & Marketing Landing Pages',
-    subtitle: 'DEV & SUPPORT',
-    description:
-      'We create effective landing pages that engage your audience, showcase the value of your products, and ensure they receive the attention they deserve.',
-    techs: ['A/B TESTING', 'SEO', 'FRAMER'],
-  },
-  {
-    icon: IconSettings,
-    title: 'Technical team as a service',
-    subtitle: 'BUILDING & MANAGING',
-    description:
-      'Whether you need ongoing technical support or assistance on demand, we can provide a flexible and professional extension to your team.',
-    techs: ['PROJECT MANAGEMENT', 'PROGRAMMING', 'UX/UI DESIGN'],
   },
 ];
 

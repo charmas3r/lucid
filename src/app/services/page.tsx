@@ -109,7 +109,7 @@ const services = [
     highlights: ['100 Lighthouse Score', 'Technical SEO', 'Content Strategy'],
     gradient: 'linear-gradient(135deg, #0A1A3F 0%, #1F4FD8 100%)',
     startingPrice: seoStartingPrice,
-    priceLabel: '/month',
+    pricePrefix: '',
   },
   {
     icon: IconChartBar,
@@ -132,7 +132,7 @@ const services = [
     highlights: ['Google Business Profile', 'Map Pack Ranking', 'Reviews & Citations'],
     gradient: 'linear-gradient(135deg, #0CCE6B 0%, #4DA3FF 100%)',
     startingPrice: seoStartingPrice,
-    priceLabel: '/month',
+    pricePrefix: '',
   },
 ];
 
@@ -257,7 +257,7 @@ const faqs = [
   },
   {
     question: 'What if I need changes after launch?',
-    answer: 'Minor tweaks in the first 30 days are included. After that, we offer retainer packages starting at $500/month for ongoing updates, or you can request changes on an hourly basis ($150/hr). Many clients also maintain their own content through the CMS we set up.',
+    answer: 'Minor tweaks in the first 30 days are included. After that, we offer monthly retainer packages for ongoing SEO, content, and updates, or one-off changes on request. Many clients also manage their own content through the CMS we set up. Ask us for a quote.',
   },
   {
     question: 'Can I update the website myself?',
@@ -608,8 +608,7 @@ export default function ServicesPage() {
                           <Box ta="right">
                             <Text size="xs" c="dimmed">Starting at</Text>
                             <Text fw={700} size="xl" c="white">
-                              ${service.startingPrice}
-                              {service.priceLabel && <Text component="span" size="sm" c="dimmed">{service.priceLabel}</Text>}
+                              {service.pricePrefix ?? '$'}{service.startingPrice}
                             </Text>
                           </Box>
                         </Group>

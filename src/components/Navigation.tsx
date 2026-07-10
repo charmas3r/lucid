@@ -21,18 +21,18 @@ import { DiscountBanner, useDiscountBanner } from './DiscountBanner';
 import { trackEvent, EVENTS } from '@/lib/analytics';
 
 const serviceSubLinks = [
-  { label: 'Web Development', href: '/services/web-development', icon: IconCode },
-  { label: 'Mobile Apps', href: '/services/mobile-apps', icon: IconDeviceMobile },
-  { label: 'E-Commerce', href: '/services/ecommerce', icon: IconShoppingCart },
-  { label: 'SEO Services', href: '/services/seo-services', icon: IconSearch },
   { label: 'Local SEO', href: '/services/local-seo', icon: IconMapPin },
+  { label: 'SEO Services', href: '/services/seo-services', icon: IconSearch },
   { label: 'Conversion Optimization', href: '/services/conversion-optimization', icon: IconChartBar },
+  { label: 'Web Development', href: '/services/web-development', icon: IconCode },
+  { label: 'E-Commerce', href: '/services/ecommerce', icon: IconShoppingCart },
+  { label: 'Mobile Apps', href: '/services/mobile-apps', icon: IconDeviceMobile },
 ];
 
 const navLinks = [
   { label: 'SERVICES', href: '/services', hasDropdown: true },
   { label: 'CASE STUDIES', href: '/case-studies' },
-  { label: 'PRICING', href: '/pricing' },
+  { label: 'PACKAGES', href: '/pricing' },
   { label: 'ABOUT', href: '/about' },
 ];
 
