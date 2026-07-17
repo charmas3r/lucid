@@ -402,7 +402,7 @@ export default function ServiceAreasPage() {
                   <Anchor
                     href="https://share.google/9QzfdpHBMY0OMRO2h"
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener noreferrer nofollow"
                     style={{ textDecoration: 'none' }}
                   >
                     <Paper
@@ -1364,7 +1364,7 @@ export default function ServiceAreasPage() {
                 <Anchor
                   href="https://share.google/9QzfdpHBMY0OMRO2h"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow"
                   style={{ textDecoration: 'none' }}
                 >
                   <Group gap="xs" mt="md">

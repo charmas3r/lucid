@@ -62,7 +62,7 @@ const components: PortableTextComponents = {
         <Anchor
           href={href}
           target={external ? '_blank' : undefined}
-          rel={external ? 'noopener noreferrer' : undefined}
+          rel={external ? 'noopener noreferrer nofollow' : undefined}
           style={{ color: '#4DA3FF' }}
         >
           {children}

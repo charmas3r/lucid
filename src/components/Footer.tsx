@@ -139,6 +139,7 @@ export function Footer() {
                   <Anchor
                     href={social.href}
                     target="_blank"
+                    rel="noopener noreferrer nofollow"
                     aria-label={social.label}
                     onClick={() => trackEvent(EVENTS.FOOTER_CLICK_SOCIAL, { platform: social.label })}
                     style={{
@@ -228,7 +229,7 @@ export function Footer() {
               <Anchor
                 href="https://policies.google.com/privacy"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener noreferrer nofollow"
                 style={{ color: '#7A94BA', textDecoration: 'underline' }}
               >
                 Privacy Policy
@@ -237,7 +238,7 @@ export function Footer() {
               <Anchor
                 href="https://policies.google.com/terms"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener noreferrer nofollow"
                 style={{ color: '#7A94BA', textDecoration: 'underline' }}
               >
                 Terms of Service
