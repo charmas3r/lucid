@@ -11,7 +11,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: [
           '/studio/',
           '/api/',
-          '/_next/',
           '/private/',
         ],
       },
